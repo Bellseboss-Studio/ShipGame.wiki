@@ -1,26 +1,26 @@
 # Carpeta principal
 La carpeta principal es la carpeta Script, donde estan todas las demas carpetas que controlan el juego
 
-![PrincipalFoders](images/PrincipalFolders.png)
+![PrincipalFoders](images/PrincipalFolders.PNG)
 
 Para cada carpeta representa un assembly que es un moulo especifico.
 
 En estos encontramos a
 
 EnemyFactory
-![PrincipalFoders](images/EnemyFactoryFolder.png)
+![PrincipalFoders](images/EnemyFactoryFolder.PNG)
 
 BulletFactory
-![PrincipalFoders](images/BulletFactoryFolder.png)
+![PrincipalFoders](images/BulletFactoryFolder.PNG)
 
 Player
-![PrincipalFoders](images/PlayerFolder.png)
+![PrincipalFoders](images/PlayerFolder.PNG)
 
 Enemy
-![PrincipalFoders](images/EnemyFolder.png)
+![PrincipalFoders](images/EnemyFolder.PNG)
 
 Scene
-![PrincipalFoders](images/SceneFolder.png)
+![PrincipalFoders](images/SceneFolder.PNG)
 
 View
-![PrincipalFoders](images/ViewFolder.png)
+![PrincipalFoders](images/ViewFolder.PNG)
