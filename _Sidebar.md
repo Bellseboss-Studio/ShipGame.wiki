@@ -1,7 +1,7 @@
-1. [Distribucion del proyecto](distribution)
+1. [Distribucion del proyecto](Distribution)
 2. [Creacion de Assemblys](MakingAssemblys)
 3. Logica de
-   - [Enemigo](logicEnemy)
+   - [Enemigo](LogicEnemy)
    - [Player](LogicPlayer)
    - [Escenario](LogicScene)
 4. Factorias de
