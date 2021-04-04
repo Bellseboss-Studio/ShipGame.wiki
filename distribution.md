@@ -7,20 +7,26 @@ Para cada carpeta representa un assembly que es un moulo especifico.
 
 En estos encontramos a
 
-EnemyFactory
+## EnemyFactory
+
 ![PrincipalFoders](images/EnemyFactoryFolder.PNG)
 
-BulletFactory
+## BulletFactory
+
 ![PrincipalFoders](images/BulletFactoryFolder.PNG)
 
-Player
+## Player
+
 ![PrincipalFoders](images/PlayerFolder.PNG)
 
-Enemy
+## Enemy
+
 ![PrincipalFoders](images/EnemyFolder.PNG)
 
-Scene
+## Scene
+
 ![PrincipalFoders](images/SceneFolder.PNG)
 
-View
+## View
+
 ![PrincipalFoders](images/ViewFolder.PNG)
