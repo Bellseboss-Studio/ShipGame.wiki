@@ -1,7 +1,7 @@
 # Carpeta principal
 La carpeta principal es la carpeta Script, donde estan todas las demas carpetas que controlan el juego
 
-![PrincipalFoders](images/PrincipalFolders.PNG)
+![PrincipalFoders](images/PrincipalFloders.PNG)
 
 Para cada carpeta representa un assembly que es un moulo especifico.
 
