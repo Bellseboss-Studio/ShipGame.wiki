@@ -1,0 +1,1 @@
+![DiagramAssemblys](images/DiagramaDePaquetes.png)
