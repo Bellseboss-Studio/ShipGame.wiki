@@ -2,14 +2,14 @@ Bienvenidos a la wiki tecnica del ShipGame
 
 Indice
 
-1. Distribucion del proyecto
-2. Creacion de Assemblys
+1. [Distribucion del proyecto](Distribution)
+2. [Creacion de Assemblys](MakingAssemblys)
 3. Logica de
-   - Enemigo
-   - Player
-   - Escenario
+   - [Enemigo](LogicEnemy)
+   - [Player](LogicPlayer)
+   - [Escenario](LogicScene)
 4. Factorias de
-   - Enemigos
-   - Balas
-5. Observadores
-6. TDD del proyecto
+   - [Enemigos](FactoryEnemys)
+   - [Balas](FactoryBullets)
+5. [Observadores](Observers)
+6. [TDD del proyecto](TDD)
